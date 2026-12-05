@@ -15,7 +15,7 @@
   <!-- Tailwind compiled CSS -->
   <link rel="stylesheet" href="./dist/output.css">
   <!-- Custom styles -->
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <style>
     .event-card {
       transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
@@ -103,7 +103,6 @@
     <a href="events.html"          class="side-link" style="background:rgba(249,115,22,0.18);color:#fff;"><span class="side-icon" style="background:rgba(249,115,22,0.3);color:#f97316;border-color:rgba(249,115,22,0.5);"><svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></span>Events &amp; Workshops</a>
     <a href="achievements.html"    class="side-link"><span class="side-icon"><svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg></span>Achievements</a>
     <a href="gallery.html"         class="side-link"><span class="side-icon"><svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></span>Image Gallery</a>
-    <a href="recruitment.html"     class="side-link"><span class="side-icon"><svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2.121-5.879a3 3 0 10-4.242 4.242 3 3 0 004.242-4.242zM15 21H3v-1a6 6 0 0112 0v1z"/></svg></span>Recruitment</a>
     <a href="index.html#contact"   class="side-link" onclick="closeSidebar()"><span class="side-icon"><svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></span>Contact Us</a>
   </div>
   <div style="padding:14px 24px;border-top:1.5px solid rgba(255,255,255,0.14);">
@@ -150,19 +149,147 @@
       From circuit design to autonomous bot fabrication, our interactive workshops bridge theory with hands-on engineering experience.
     </p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
-      <a href="#featured" class="btn-iris">Recent Workshops</a>
+      <a href="#upcoming" class="btn-iris">Upcoming Workshops</a>
+      <a href="#featured" class="btn-cyber">Recent Workshops</a>
       <a href="#domains" class="btn-cyber">Technical Domains</a>
     </div>
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════
+     UPCOMING EVENTS & WORKSHOPS
+══════════════════════════════════════════════ -->
+<section id="upcoming" class="fade-in-section section-orange" style="padding:64px 24px;">
+  <div style="max-width:1100px;margin:0 auto;">
+    <p class="section-eyebrow" style="text-align:center;">Coming Soon &bull; Hands-on Bootcamps</p>
+    <h2 style="font-family:'Inter',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-align:center;margin-bottom:14px;" class="grad-text">Upcoming Events &amp; Workshops</h2>
+    <p style="text-align:center;color:rgba(202,202,210,0.82);max-width:700px;margin:0 auto 48px;font-size:1rem;line-height:1.7;">
+      Intensive technical bootcamps designed to take you from foundational concepts to building real, physical hardware and working prototypes.
+    </p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:28px;">
+
+      <!-- Workshop 1: Fusion 360 -->
+      <article class="holo-card event-card" style="padding:0;border-radius:18px;overflow:hidden;border:1.8px solid rgba(249,115,22,0.6);background:#12151e;display:flex;flex-direction:column;">
+        <div style="padding:28px 24px 20px;border-bottom:1px solid rgba(255,255,255,0.08);background:linear-gradient(135deg,rgba(249,115,22,0.14) 0%,rgba(18,21,30,0.6) 100%);">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+            <span class="role-badge" style="font-size:0.65rem;">Upcoming Workshop</span>
+            <span class="role-badge-cyan" style="font-size:0.65rem;">CAD &amp; Prototyping</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div style="width:48px;height:48px;border-radius:12px;background:rgba(249,115,22,0.18);border:1.5px solid rgba(249,115,22,0.5);display:flex;align-items:center;justify-content:center;color:#f97316;flex-shrink:0;">
+              <svg width="26" height="26" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"/></svg>
+            </div>
+            <div>
+              <h3 style="font-family:'Inter',sans-serif;font-weight:800;font-size:1.3rem;color:#fff;line-height:1.2;margin:0 0 4px;">Fusion 360 Workshop</h3>
+              <p style="font-size:0.75rem;color:rgba(202,202,210,0.6);margin:0;letter-spacing:0.04em;text-transform:uppercase;">3D CAD, Generative Design &amp; 3D Printing</p>
+            </div>
+          </div>
+        </div>
+        <div style="padding:24px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">
+          <p style="font-size:0.92rem;line-height:1.75;color:rgba(202,202,210,0.85);margin-bottom:20px;">
+            Master mechanical 3D modeling using Autodesk Fusion 360. Learn parametric constraints, solid &amp; surface modeling, robotic chassis assembly, generative structural optimization, and export pipelines for rapid 3D printing and CNC machining.
+          </p>
+          <div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;">
+              <span class="role-badge" style="font-size:0.6rem;">Autodesk Fusion 360</span>
+              <span class="role-badge-blue" style="font-size:0.6rem;">Parametric Modeling</span>
+              <span class="role-badge-cyan" style="font-size:0.6rem;">Chassis Design</span>
+              <span class="role-badge-blue" style="font-size:0.6rem;">3D Slicing</span>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid rgba(255,255,255,0.08);font-size:0.82rem;color:rgba(202,202,210,0.65);">
+              <span>Dates: <strong>Announcing Soon</strong></span>
+              <span style="color:#f97316;font-weight:700;">Hands-on Lab</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Workshop 2: Rocketry -->
+      <article class="holo-card event-card" style="padding:0;border-radius:18px;overflow:hidden;border:1.8px solid rgba(56,189,248,0.6);background:#12151e;display:flex;flex-direction:column;">
+        <div style="padding:28px 24px 20px;border-bottom:1px solid rgba(255,255,255,0.08);background:linear-gradient(135deg,rgba(56,189,248,0.14) 0%,rgba(18,21,30,0.6) 100%);">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+            <span class="role-badge-blue" style="font-size:0.65rem;">Upcoming Workshop</span>
+            <span class="role-badge" style="font-size:0.65rem;">Aerospace &amp; Avionics</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div style="width:48px;height:48px;border-radius:12px;background:rgba(56,189,248,0.18);border:1.5px solid rgba(56,189,248,0.5);display:flex;align-items:center;justify-content:center;color:#38bdf8;flex-shrink:0;">
+              <svg width="26" height="26" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.63 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.58-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7a14.92 14.92 0 01-2.58 5.84"/></svg>
+            </div>
+            <div>
+              <h3 style="font-family:'Inter',sans-serif;font-weight:800;font-size:1.3rem;color:#fff;line-height:1.2;margin:0 0 4px;">Rocketry Workshop</h3>
+              <p style="font-size:0.75rem;color:rgba(202,202,210,0.6);margin:0;letter-spacing:0.04em;text-transform:uppercase;">Aerodynamics, Propulsion &amp; Avionics</p>
+            </div>
+          </div>
+        </div>
+        <div style="padding:24px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">
+          <p style="font-size:0.92rem;line-height:1.75;color:rgba(202,202,210,0.85);margin-bottom:20px;">
+            An immersive introduction to aerospace engineering through model rocketry. Explore rocket aerodynamic stability (Cp vs Cg), solid propellant thrust profiles, airframe construction, dual-deployment parachute recovery systems, and electronic altimeters.
+          </p>
+          <div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;">
+              <span class="role-badge-cyan" style="font-size:0.6rem;">Model Rocketry</span>
+              <span class="role-badge" style="font-size:0.6rem;">Aerodynamic Stability</span>
+              <span class="role-badge-blue" style="font-size:0.6rem;">Solid Propulsion</span>
+              <span class="role-badge-cyan" style="font-size:0.6rem;">Flight Recovery</span>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid rgba(255,255,255,0.08);font-size:0.82rem;color:rgba(202,202,210,0.65);">
+              <span>Dates: <strong>Announcing Soon</strong></span>
+              <span style="color:#38bdf8;font-weight:700;">Build &amp; Launch</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Workshop 3: IoT -->
+      <article class="holo-card event-card" style="padding:0;border-radius:18px;overflow:hidden;border:1.8px solid rgba(59,130,246,0.6);background:#12151e;display:flex;flex-direction:column;">
+        <div style="padding:28px 24px 20px;border-bottom:1px solid rgba(255,255,255,0.08);background:linear-gradient(135deg,rgba(59,130,246,0.14) 0%,rgba(18,21,30,0.6) 100%);">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+            <span class="role-badge-cyan" style="font-size:0.65rem;">Upcoming Workshop</span>
+            <span class="role-badge-blue" style="font-size:0.65rem;">Connected Systems</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div style="width:48px;height:48px;border-radius:12px;background:rgba(37,99,235,0.18);border:1.5px solid rgba(59,130,246,0.5);display:flex;align-items:center;justify-content:center;color:#60a5fa;flex-shrink:0;">
+              <svg width="26" height="26" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/></svg>
+            </div>
+            <div>
+              <h3 style="font-family:'Inter',sans-serif;font-weight:800;font-size:1.3rem;color:#fff;line-height:1.2;margin:0 0 4px;">IoT Workshop</h3>
+              <p style="font-size:0.75rem;color:rgba(202,202,210,0.6);margin:0;letter-spacing:0.04em;text-transform:uppercase;">ESP32, Wireless Protocols &amp; Telemetry</p>
+            </div>
+          </div>
+        </div>
+        <div style="padding:24px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">
+          <p style="font-size:0.92rem;line-height:1.75;color:rgba(202,202,210,0.85);margin-bottom:20px;">
+            Bridge embedded hardware and the cloud. Program ESP32 microcontrollers, interface sensor arrays, establish wireless robot control, implement lightweight MQTT publish/subscribe protocols, and build live web telemetry dashboards.
+          </p>
+          <div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;">
+              <span class="role-badge-blue" style="font-size:0.6rem;">ESP32 Microcontroller</span>
+              <span class="role-badge-cyan" style="font-size:0.6rem;">Sensor Interfacing</span>
+              <span class="role-badge" style="font-size:0.6rem;">MQTT &amp; WebSockets</span>
+              <span class="role-badge-blue" style="font-size:0.6rem;">Cloud Dashboard</span>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid rgba(255,255,255,0.08);font-size:0.82rem;color:rgba(202,202,210,0.65);">
+              <span>Dates: <strong>Announcing Soon</strong></span>
+              <span style="color:#60a5fa;font-weight:700;">IoT Prototyping</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="iris-divider"></div>
+
+<!-- ══════════════════════════════════════════════
      RECENT / FEATURED WORKSHOPS
 ══════════════════════════════════════════════ -->
-<section id="featured" class="fade-in-section section-orange" style="padding:64px 24px;">
+<section id="featured" class="fade-in-section section-blue" style="padding:64px 24px;">
   <div style="max-width:1080px;margin:0 auto;">
     <p class="section-eyebrow" style="text-align:center;">Flagship Activities</p>
-    <h2 style="font-family:'Inter',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-align:center;margin-bottom:48px;" class="grad-text">Featured Workshops</h2>
+    <h2 style="font-family:'Inter',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-align:center;margin-bottom:48px;" class="grad-text-cyan">Featured Past Workshops</h2>
 
     <div style="display:flex;flex-direction:column;gap:36px;">
 
@@ -269,10 +396,10 @@
 <!-- ══════════════════════════════════════════════
      TECHNICAL DOMAINS & CURRICULUM
 ══════════════════════════════════════════════ -->
-<section id="domains" class="fade-in-section section-blue" style="padding:64px 24px;">
+<section id="domains" class="fade-in-section section-orange" style="padding:64px 24px;">
   <div style="max-width:1100px;margin:0 auto;">
     <p class="section-eyebrow" style="text-align:center;">Skill Tracks</p>
-    <h2 style="font-family:'Inter',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-align:center;margin-bottom:48px;" class="grad-text-cyan">Core Workshop Domains</h2>
+    <h2 style="font-family:'Inter',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-align:center;margin-bottom:48px;" class="grad-text">Core Workshop Domains</h2>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;">
 
@@ -319,23 +446,23 @@
 <div class="iris-divider"></div>
 
 <!-- ══════════════════════════════════════════════
-     UPCOMING INITIATIVES & RECRUITMENT CALLOUT
+     COMMUNITY & WORKSHOP INQUIRIES
 ══════════════════════════════════════════════ -->
-<section class="fade-in-section section-orange" style="padding:56px 24px;">
+<section class="fade-in-section section-blue" style="padding:56px 24px;">
   <div style="max-width:960px;margin:0 auto;">
-    <article id="events-recruitment-callout" class="holo-card" style="padding:36px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;border:1.8px solid rgba(249,115,22,0.55);background:linear-gradient(135deg,rgba(249,115,22,0.08) 0%,#12151e 100%);">
+    <article class="holo-card" style="padding:36px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;border:1.8px solid rgba(59,130,246,0.55);background:linear-gradient(135deg,rgba(59,130,246,0.08) 0%,#12151e 100%);">
       <div style="max-width:580px;">
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
-          <span id="events-recruitment-badge" class="role-badge">Join the Engineering Team</span>
-          <span class="role-badge-blue" style="font-size:0.65rem;">2nd &amp; 3rd Years Only</span>
+          <span class="role-badge">Join Our Community</span>
+          <span class="role-badge-blue" style="font-size:0.65rem;">Open to All NMAMIT Students</span>
         </div>
-        <h3 id="events-recruitment-title" style="font-family:'Inter',sans-serif;font-weight:800;font-size:1.4rem;color:#fff;margin-bottom:8px;">Ready to build with us?</h3>
-        <p id="events-recruitment-desc" style="font-size:0.92rem;line-height:1.7;color:rgba(202,202,210,0.85);">
-          Recruitment for 2nd and 3rd year students is live with direct personal interviews. Register before Sept 12, 11:59 PM to join the club and collaborate on national-level competitions.
+        <h3 style="font-family:'Inter',sans-serif;font-weight:800;font-size:1.4rem;color:#fff;margin-bottom:8px;">Want to participate in our upcoming workshops?</h3>
+        <p style="font-size:0.92rem;line-height:1.7;color:rgba(200,195,232,0.85);">
+          Dates, venues, and pre-registration links for the Fusion 360, Rocketry, and IoT workshops will be announced on our official WhatsApp Channel and Instagram. Stay tuned!
         </p>
       </div>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a id="events-recruitment-btn" href="recruitment.html" class="btn-iris">Recruitment Details &rarr;</a>
+        <a href="https://whatsapp.com/channel/0029VbBAOet8KMqgtmJHcg3S" target="_blank" rel="noopener" class="btn-iris">Join WhatsApp Channel &rarr;</a>
         <a href="index.html#contact" class="btn-cyber">Contact Club</a>
       </div>
     </article>
